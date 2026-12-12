@@ -6,6 +6,8 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1200&color=58A6FF&center=true&vCenter=true&width=560&lines=Building+AI+agents+%26+ML+apps;Turning+data+into+decisions;Exploring+red+team+%2F+blue+team+security" alt="typing" />
 </a>
 
+[![Live Portfolio](https://img.shields.io/badge/%E2%9A%A1_LIVE_PORTFOLIO-udaysaikiran77.github.io-3de8ff?style=for-the-badge&labelColor=0b1424)](https://udaysaikiran77.github.io)
+
 ![Profile views](https://komarev.com/ghpvc/?username=Udaysaikiran77&style=flat-square&color=58a6ff&label=profile+views)
 
 </div>
@@ -24,9 +26,9 @@ I build practical **machine learning, AI-agent and security projects** — from 
 
 <div align="center">
 
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/uday-kiran-vadlakonda/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:udaykiranvadlakonda98@gmail.com)
-
 </div>
 
 ---
@@ -88,4 +90,3 @@ I build practical **machine learning, AI-agent and security projects** — from 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:2c5364,100:0f2027&section=footer" width="100%"/>
 
 </div>
-
